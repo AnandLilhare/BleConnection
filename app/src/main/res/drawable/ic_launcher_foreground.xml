@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108.0"
+    android:viewportHeight="108.0">
+    <!-- Centered bold filled Bluetooth symbol with optimal 66dp safe zone (inside 108dp) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59.3,47.3L42.2,30.2c-0.4,-0.4 -1.0,-0.4 -1.4,0.0s-0.4,1.0 0.0,1.4l15.0,15.0l-15.0,15.0c-0.4,0.4 -0.4,1.0 0.0,1.4c0.2,0.2 0.5,0.3 0.7,0.3s0.5,-0.1 0.7,-0.3l17.1,-17.1c0.4,-0.4 0.4,-1.0 0.0,-1.4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65.0,52.2L47.9,35.1c-0.4,-0.4 -1.0,-0.4 -1.4,0.0s-0.4,1.0 0.0,1.4l15.0,15.0l-15.0,15.0c-0.4,0.4 -0.4,1.0 0.0,1.4s1.0,0.4 1.4,0.0l17.1,-17.1c0.4,-0.4 0.4,-1.0 0.0,-1.4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54.0,22.0L54.0,86.0L57.0,86.0L57.0,22.0z" />
+</vector>

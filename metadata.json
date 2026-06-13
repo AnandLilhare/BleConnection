@@ -1,0 +1,6 @@
+{
+  "name": "BLE Scanner",
+  "description": "A feature-rich BLE scan and connection utility optimized for the V.BTTN smart button.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
